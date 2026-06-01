@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maila Minotti — Personal Logo Design</title>
+<meta name="description" content="Progetto Personal Logo Design: Maila Minotti — Portfolio di Maila Minotti, Web & Graphic Designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/progetto1.css?v=2">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="Maila Minotti — home">
+      <img
+        src="images/logo.png"
+        alt="Maila Minotti Logo"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+      >
+      <!-- Fallback logo mark se l'immagine non è disponibile -->
+      <span class="logo-mark">m</span>
+      <span class="logo-txt">
+        <b>maila minotti</b>
+        <span>web designer</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" aria-label="Apri menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================================
+     MENU OVERLAY
+     ============================================================ -->
+<nav class="menu" id="menu" aria-label="Menu principale">
+  <a href="index.html#home"       class="menu-link">Home</a>
+  <a href="index.html#formazione" class="menu-link">Formazione &amp; Exp.</a>
+  <a href="index.html#skills"     class="menu-link">Tools</a>
+  <a href="index.html#progetti"   class="menu-link">Progetti</a>
+  <a href="index.html#contatti"   class="menu-link">Contatti</a>
+  <a href="cv/curriculum.pdf" class="btn btn-ghost menu-cv" download>
+    Scarica il mio CV
+    <svg class="arr" viewBox="0 0 9 9">
+      <path d="M1 8L8 1M8 1H2M8 1V7" stroke="#f1f1f1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</nav>
+
+<!-- ============================================================
+     HERO PROGETTO
+     ============================================================ -->
+<section class="proj-hero">
+  <div class="wrap">
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb reveal">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-sep"></span>
+      <a href="index.html#progetti">Progetti</a>
+      <span class="breadcrumb-sep"></span>
+      <span class="current">Personal Branding</span>
+    </div>
+
+    <!-- Titolo grande -->
+    <h6 class="proj-title reveal" style="margin-bottom: 20px;">Maila Minotti<em> — Logo Design</em> </h6>
+
+
+    <!-- Meta: anno, cliente, ruolo -->
+<!--     <div class="proj-meta reveal">
+      <div class="proj-meta-item">
+        <div class="lbl">Anno</div>
+        <div class="val">2026</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="lbl">Cliente</div>
+        <div class="val">ITS INCOM</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="lbl">Categoria</div>
+        <div class="val">Data Visualization / Interactive Prototype</div>
+      </div>
+    </div>
+
+    <! Breve descrizione -->
+
+  </div>
+
+</section>
+
+<!-- ============================================================
+     GALLERY IMMAGINI PROGETTO — CAROSELLO
+     ============================================================ -->
+<section class="proj-gallery">
+  <div class="wrap">
+
+    <h2 class="sec-head reveal">Gallery <span class="soft">...</span></h2>
+
+    <div class="carousel-outer reveal">
+
+      <!-- Track scorrevole -->
+      <div class="carousel-track-wrap" id="carouselWrap">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- Slide 1 -->
+          <div class="carousel-slide">
+            <img src="images/prog2/monogramma.png" alt="Maila Minotti logo">
+            <div class="gallery-label">
+              <strong>Logo principale</strong>
+              Sintesi dell’identità visiva in forma essenziale
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+            <img src="images/prog2/businesscard.jpeg" alt="business card">
+            <div class="gallery-label">
+              <strong>Applicazione su biglietto da visita</strong>
+            Declinazione del logo su supporto di branding personale
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+            <img src="images/prog2/notebook.jpeg" alt="Maila Minotti">
+            <div class="gallery-label">
+              <strong>Applicazione su quaderno</strong>
+              Esempio di utilizzo del logo in contesti editoriali e quotidiani
+            </div>
+          </div>
+
+        </div><!-- /track -->
+  </div><!-- /wrap -->
+
+      <!-- Controlli: dots + frecce -->
+      <div class="carousel-controls">
+        <div class="carousel-dots" id="carouselDots"></div>
+        <div class="carousel-arrows">
+          <button class="carousel-btn" id="btnPrev" aria-label="Slide precedente">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 3L5 8l5 5"/>
+            </svg>
+          </button>
+          <button class="carousel-btn" id="btnNext" aria-label="Slide successiva">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3l5 5-5 5"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+    </div><!-- /carousel-outer -->
+  </div>
+</section>
+
+
+<!-- ============================================================
+     OVERVIEW PROGETTO
+     ============================================================ -->
+<section class="proj-overview">
+  <div class="wrap">
+
+    <div class="overview-grid">
+
+      <!-- Testo descrittivo -->
+      <div class="overview-text reveal">
+        <p>
+          Progettazione del logo personale "Maila Minotti", sviluppato come monogramma minimale
+          per rappresentare un'identità visiva moderna, riconoscibile e versatile.
+        </p>
+
+        <p>
+          Il marchio nasce dall'unione di forme morbide e geometriche che costruiscono una "m" compatta
+          ed equilibrata, capace di trasmettere precisione, creatività e professionalità. Il cerchio finale
+          diventa l'elemento distintivo del logo, contribuendo a rafforzarne la riconoscibilità.
+        </p>
+        <p>
+          L'intero sistema è stato progettato per garantire leggibilità e coerenza su portfolio, social
+          media e materiali di branding, adattandosi efficacemente sia al digitale che alla stampa.
+        </p>
+
+      </div>
+
+      <!-- Numeri chiave -->
+      <div class="overview-numbers">
+        <div class="overview-stat reveal">
+          <div class="num">2<span class="accent"> +</span></div>
+          <div class="desc">Settimane di sviluppo</div>
+        </div>
+        <div class="overview-stat reveal">
+          <div class="num">10<span class="accent"> +</span></div>
+          <div class="desc">Varianti e studi del logo</div>
+        </div>
+        <div class="overview-stat reveal">
+          <div class="num">1<span class="accent"> Identità</span></div>
+          <div class="desc"> visiva personale completa</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHALLENGE / SOLUZIONE
+     ============================================================ -->
+<section class="proj-challenge">
+  <div class="wrap">
+
+    <h2 class="sec-head reveal">Challenge <span class="soft">& Soluzione</span></h2>
+
+    <div class="challenge-grid">
+
+      <!-- Challenge -->
+      <div class="challenge-card reveal">
+        <div class="c-icon red">
+          <svg viewBox="0 0 20 20" fill="none" stroke="var(--rose)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="10" cy="10" r="8"/>
+            <path d="M10 6v5M10 14h.01"/>
+          </svg>
+        </div>
+        <span class="c-label">La sfida</span>
+        <h3>Un'identità semplice ma memorabile</h3>
+        <p>
+          Creare un logo personale capace di comunicare professionalità e creatività
+          attraverso uno stile minimale, mantenendo versatilità e riconoscibilità in ogni contesto.
+        </p>
+      </div>
+
+      <!-- Soluzione -->
+      <div class="challenge-card reveal">
+        <div class="c-icon green">
+          <svg viewBox="0 0 20 20" fill="none" stroke="#5bc89a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="10" cy="10" r="8"/>
+            <path d="M6.5 10.5l2.5 2.5 4.5-5"/>
+          </svg>
+        </div>
+        <span class="c-label">La soluzione</span>
+        <h3>Un logo essenziale e distintivo</h3>
+        <p>
+        Sviluppo di un logo essenziale basato su forme geometriche pulite e una composizione
+        equilibrata, pensato per garantire forte impatto visivo, leggibilità e adattabilità.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STACK / TOOLS USATI
+     ============================================================ -->
+<section class="proj-stack">
+  <div class="wrap">
+
+    <h2 class="sec-head reveal">Tools <span class="soft">utilizzati</span></h2>
+
+    <div class="stack-grid" id="stackGrid"></div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     NAVIGAZIONE: torna ai progetti / prossimo progetto
+     ============================================================ -->
+<section class="proj-nav">
+  <div class="wrap">
+    <div class="proj-nav-inner">
+
+      <!-- Torna ai progetti -->
+      <a href="index.html#progetti" class="proj-back reveal">
+        <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 5L8 11l6 6"/>
+        </svg>
+        Torna ai progetti
+      </a>
+
+      <!-- Prossimo progetto -->
+      <a href="progetto3.html" class="proj-next-card reveal">
+        <div class="proj-next-info">
+          <div class="lbl">Prossimo progetto</div>
+          <div class="title">Oscar Winning Films</div>
+        </div>
+        <div class="proj-next-arrow">
+          <svg width="12" height="12" viewBox="0 0 9 9" fill="none">
+            <path d="M1 8L8 1M8 1H2M8 1V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTATTI — identica alla Home
+     ============================================================ -->
+<section class="contatti" id="contatti">
+  <div class="wrap">
+    <h2 class="cta-head reveal">Iniziamo <em>qualcosa</em></h2>
+    <p class="cta-sub reveal">Sempre curiosa di imparare, creare e collaborare a nuovi progetti digitali.</p>
+    <a href="mailto:mmaila.work@gmail.com" class="cta-mail reveal">mmaila.work@gmail.com</a>
+
+    <div class="socials reveal">
+
+      <!-- Instagram -->
+      <a class="social" href="https://www.instagram.com/_maila.design/" target="_blank" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/>
+        </svg>
+        Instagram
+      </a>
+
+      <!-- LinkedIn -->
+      <a class="social" href="https://www.linkedin.com/in/maila-minotti-95b88a3b8/" target="_blank" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.76V21h-4v-5.3c0-1.27-.02-2.9-1.8-2.9-1.8 0-2.07 1.38-2.07 2.8V21h-4z"/>
+        </svg>
+        LinkedIn
+      </a>
+
+      <!-- Telefono -->
+      <a class="social" href="tel:+393486946420" aria-label="Telefono">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6.6 3h3.2l1.6 4-2.1 1.4a13 13 0 0 0 5.7 5.7L16.4 17l4 1.6v3.2a1.6 1.6 0 0 1-1.7 1.6C9.9 22.9 1.1 14.1 1 5.3A1.6 1.6 0 0 1 2.6 3z"/>
+        </svg>
+        Telefono
+      </a>
+
+      <!-- Email -->
+      <a class="social" href="mailto:mmaila.work@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+          <path d="M3 6l9 7 9-7"/>
+        </svg>
+        E-mail
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER — identico alla Home
+     ============================================================ -->
+     <footer class="footer">
+       <div class="c"> Autorizzo il trattamento dei miei dati personali ai sensi del D.Lgs. 196/2003, come modificato dal D.Lgs. 101/2018, e dell'art. 13 del GDPR (Regolamento UE 2016/679) ai fini della ricerca e selezione del personale</div>
+     </footer>
+
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+/* ---- Stack tools usati nel progetto ---- */
+const STACK_TOOLS = [
+  { n:"Illustrator", m:"Ai", c:"Adobe",  col:"#ff9a3c", icon:"images/illustrator.png" },
+  { n:"Photoshop",   m:"Ps", c:"Adobe",  col:"#3aa6ff", icon:"images/Photoshop.png" }
+];
+document.getElementById('stackGrid').innerHTML = STACK_TOOLS.map(t => `
+  <div class="stack-item">
+    <div class="stack-ic">
+      <img src="${t.icon}" alt="${t.n}" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="stack-fallback">${t.m}</span>
+    </div>
+    <div class="name">${t.n}</div>
+    <div class="cat">${t.c}</div>
+  </div>`
+).join('');
+
+/* ---- Carousel ---- */
+(function () {
+  const track    = document.getElementById('carouselTrack');
+  const wrap     = document.getElementById('carouselWrap');
+  const btnPrev  = document.getElementById('btnPrev');
+  const btnNext  = document.getElementById('btnNext');
+  const dotsWrap = document.getElementById('carouselDots');
+
+  const slides   = Array.from(track.children);
+  const total    = slides.length;
+  let current    = 0;
+
+  /* Genera dots */
+  slides.forEach((_, i) => {
+    const d = document.createElement('button');
+    d.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+    d.setAttribute('aria-label', 'Slide ' + (i + 1));
+    d.addEventListener('click', () => goTo(i));
+    dotsWrap.appendChild(d);
+  });
+
+  function getDots() { return Array.from(dotsWrap.children) }
+
+  function getSlideWidth() {
+    /* larghezza slide + gap */
+    return slides[0].getBoundingClientRect().width + 16;
+  }
+
+  function goTo(index) {
+    current = Math.max(0, Math.min(index, total - 1));
+    track.style.transform = `translateX(-${current * getSlideWidth()}px)`;
+    getDots().forEach((d, i) => d.classList.toggle('active', i === current));
+    btnPrev.disabled = current === 0;
+    btnNext.disabled = current === total - 1;
+  }
+
+  btnPrev.addEventListener('click', () => goTo(current - 1));
+  btnNext.addEventListener('click', () => goTo(current + 1));
+  btnPrev.disabled = true;
+
+  /* Drag / swipe */
+  let startX = 0, isDragging = false, startTranslate = 0;
+
+  wrap.addEventListener('mousedown',  e => { isDragging=true; startX=e.clientX; startTranslate=current*getSlideWidth(); track.style.transition='none' });
+  wrap.addEventListener('touchstart', e => { isDragging=true; startX=e.touches[0].clientX; startTranslate=current*getSlideWidth(); track.style.transition='none' }, {passive:true});
+
+  function onMove(x) {
+    if (!isDragging) return;
+    const dx = startX - x;
+    track.style.transform = `translateX(-${startTranslate + dx}px)`;
+  }
+  wrap.addEventListener('mousemove',  e => onMove(e.clientX));
+  wrap.addEventListener('touchmove',  e => onMove(e.touches[0].clientX), {passive:true});
+
+  function onEnd(x) {
+    if (!isDragging) return;
+    isDragging = false;
+    track.style.transition = '';
+    const dx = startX - x;
+    if (Math.abs(dx) > 60) goTo(dx > 0 ? current + 1 : current - 1);
+    else goTo(current);
+  }
+  wrap.addEventListener('mouseup',    e => onEnd(e.clientX));
+  wrap.addEventListener('mouseleave', e => onEnd(e.clientX));
+  wrap.addEventListener('touchend',   e => onEnd(e.changedTouches[0].clientX));
+
+  /* Ricalcola su resize */
+  window.addEventListener('resize', () => goTo(current), {passive:true});
+})();
+
+/* ---- Burger / menu overlay ---- */
+const burger = document.getElementById('burger');
+burger.addEventListener('click', () => {
+  const open = document.body.classList.toggle('nav-open');
+  burger.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+document.querySelectorAll('#menu a').forEach(a =>
+  a.addEventListener('click', () => {
+    document.body.classList.remove('nav-open');
+    burger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  })
+);
+
+/* ---- Navbar scroll state ---- */
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
+
+/* ---- Reveal on scroll ---- */
+const revealEls = document.querySelectorAll('.reveal');
+const revealNow = el => el.classList.add('in');
+const isInViewport = el => {
+  const r = el.getBoundingClientRect();
+  return r.top < window.innerHeight && r.bottom > 0;
+};
+
+revealEls.forEach((el, i) => {
+  el.style.transitionDelay = (i % 4 * 70) + 'ms';
+});
+
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { revealNow(e.target); io.unobserve(e.target); }
+    });
+  }, { threshold: .14 });
+
+  revealEls.forEach(el => io.observe(el));
+  requestAnimationFrame(() => {
+    revealEls.forEach(el => {
+      if (isInViewport(el)) { revealNow(el); io.unobserve(el); }
+    });
+  });
+} else {
+  revealEls.forEach(revealNow);
+}
+</script>
+
+</body>
+</html>
